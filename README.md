@@ -82,8 +82,10 @@ Where things are saved:
 ## The Bluetooth mala
 
 The firmware is `MalaCounter.ino` (ESP32-C3 Super Mini, SSD1306 OLED, one
-button; kept outside this repository, in the Arduino sketchbook). Its header
-lists the wiring and the Arduino IDE settings. The app's side of the link is in
+button), in its own repository:
+[mala-firmware](https://github.com/Jampaa/mala-firmware). Its README lists the
+wiring and the Arduino IDE settings. App 1.0.0 works with firmware 1.1.1
+(Bluetooth protocol version 1). The app's side of the link is in
 `lib/features/mala/data/device/`, and `mala_device_protocol.dart` must match
 the firmware:
 
