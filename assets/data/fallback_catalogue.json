@@ -1,0 +1,372 @@
+{
+ "en": {
+  "accumulators": [
+   {
+    "id": "665e78c3-96f0-4d5b-a6c2-84cd03c77215",
+    "type": "preset",
+    "target_count": 108,
+    "mala_image_id": "0521c16f-1642-489f-8fcb-770708fcf705",
+    "metadata": [
+     {
+      "language": "EN",
+      "name": "Itipiso - 9 qualities of Buddha",
+      "description": null
+     }
+    ],
+    "mantra": {
+     "id": "3af29292-2057-4c09-93a0-b51604537c8b",
+     "mantra": "इति पि सो भगवा अरहं सम्मासम्बुद्धो, विज्जाचरणसम्पन्नो सुगतो लोकविदू, अनुत्तरो पुरिसदम्मसारथि सत्था देवमनुस्सानं बुद्धो भगवा ति।",
+     "title": "Itipiso Chant",
+     "pronunciation": "Iti pi so Bhagavā arahaṃ sammā-sambuddho, Vijjā-caraṇa-sampanno sugato lokavidū, Anuttaro purisa-damma-sārathi satthā deva-manussānaṃ buddho bhagavā ‘ti.",
+     "mala_image_id": "0521c16f-1642-489f-8fcb-770708fcf705"
+    }
+   },
+   {
+    "id": "5d3deef3-d9c3-4ea8-bbf3-5f0e3c004ced",
+    "type": "preset",
+    "target_count": 108,
+    "mala_image_id": "0abf3d94-8bff-4b1e-86b6-c6af07e7d194",
+    "metadata": [
+     {
+      "language": "EN",
+      "name": "Buddha Akshobhya Mantra",
+      "description": null
+     }
+    ],
+    "mantra": {
+     "id": "efbb689a-efd4-49e9-a956-dacbbd787180",
+     "mantra": "नमो रत्नत्रयाय ।\nॐ कंकनि कंकनि रोचनि रोचनि त्रोटनि त्रोटनि त्रासनि त्रासनि प्रतिहन प्रतिहन सर्वकर्मपरम्पराणि मे सर्वसत्त्वानां च स्वाहा ॥",
+     "title": "Buddha Akshobhya Mantra",
+     "pronunciation": "NA-MO RAT-NA TRA-YA-YA OM KAM-KA-NI KAM-KA-NI RO-TSA-NI RO-TSA-NI TRO-TA-NI TRO-TA-NI TRA-SA-NI TRA-SA-NI PRA-TI-HA-NAPRA-TI-HA-NA SAR-VA KAR-MA PA-RAM PA-RA NI-ME SAR-VA SA-TO NAN-TSA SO-HA",
+     "mala_image_id": "0abf3d94-8bff-4b1e-86b6-c6af07e7d194"
+    }
+   },
+   {
+    "id": "facec15b-fbec-442b-ab8d-289da8541928",
+    "type": "preset",
+    "target_count": 108,
+    "mala_image_id": "0521c16f-1642-489f-8fcb-770708fcf702",
+    "metadata": [
+     {
+      "language": "EN",
+      "name": "Vajrasattva - 100 syllables",
+      "description": null
+     }
+    ],
+    "mantra": {
+     "id": "56cf74b5-f73d-4b6b-bf74-bfe292a310a4",
+     "mantra": "ॐ वज्रसत्त्व समयम् अनुपालय । वज्रसत्त्व त्वेनोपतिष्ठ । दृढो मे भव । सुतोष्यो मे भव । सुपोष्यो मे भव । अनुरक्तो मे भव । सर्वसिद्धिं मे प्रयच्छ । सर्वकर्मसु च मे चित्तं श्रेयः कुरु हूँ । ह ह ह ह होः । भगवन् सर्वतथागतवज्र मा मे मुञ्च । वज्री भव महासमयसत्त्व आः ॥",
+     "title": "100-Syllable Vajrasattva",
+     "pronunciation": "oṃ vajrasattvasamayam anupālaya vajrasattvatvenopatiṣṭha dṛḍho me bhava sutoṣyo me bhava supoṣyo me bhava anurakto me bhava sarvasiddhiṃ me prayaccha sarvakarmasu ca me cittaṃ śreyaḥ kuru hūṃ ha ha ha ha hoḥ bhagavan sarvatathāgatavajra mā me muñca vajrī bhava mahāsamayasattva āḥ",
+     "mala_image_id": "0521c16f-1642-489f-8fcb-770708fcf702"
+    }
+   },
+   {
+    "id": "e8bbcb28-7f2a-4eb0-b5ae-d33a1a6a652f",
+    "type": "preset",
+    "target_count": 108,
+    "mala_image_id": "0521c16f-1642-489f-8fcb-770708fcf702",
+    "metadata": [
+     {
+      "language": "EN",
+      "name": "Vajrasattva — Purification",
+      "description": null
+     }
+    ],
+    "mantra": {
+     "id": "5bbf9160-37c9-4d3c-a097-5235cf7152dd",
+     "mantra": "ॐ वज्रसत्त्व हूँ",
+     "title": "Vajrasattva",
+     "pronunciation": "Om Vajrasattva Hum",
+     "mala_image_id": "0521c16f-1642-489f-8fcb-770708fcf702"
+    }
+   },
+   {
+    "id": "79b32a6e-7419-4d46-be17-56efde89bfce",
+    "type": "preset",
+    "target_count": 108,
+    "mala_image_id": "0521c16f-1642-489f-8fcb-770708fcf708",
+    "metadata": [
+     {
+      "language": "EN",
+      "name": "Green Tara — Protection",
+      "description": null
+     }
+    ],
+    "mantra": {
+     "id": "f95fd729-4696-4b05-a7f4-1c045846ef7a",
+     "mantra": "ॐ तारे तुत्तारे तुरे स्वाहा",
+     "title": "Green Tara",
+     "pronunciation": "Om Tare Tuttare Ture Svaha",
+     "mala_image_id": "0521c16f-1642-489f-8fcb-770708fcf708"
+    }
+   },
+   {
+    "id": "ef625c6b-52f9-4c5b-8bd3-fe4964ccca38",
+    "type": "preset",
+    "target_count": 108,
+    "mala_image_id": "0521c16f-1642-489f-8fcb-770708fcf705",
+    "metadata": [
+     {
+      "language": "EN",
+      "name": "Guru Rinpoche — Blessings",
+      "description": null
+     }
+    ],
+    "mantra": {
+     "id": "ef0f2b6b-4bcc-4777-b256-698ee58f4bfe",
+     "mantra": "ॐ आः हूँ वज्र गुरु पद्म सिद्धि हूँ",
+     "title": "Padmasambhava",
+     "pronunciation": "Om Ah Hum Vajra Guru Padma Siddhi Hum",
+     "mala_image_id": "0521c16f-1642-489f-8fcb-770708fcf705"
+    }
+   },
+   {
+    "id": "08975538-4a51-416c-8634-6b65a8158a88",
+    "type": "preset",
+    "target_count": 108,
+    "mala_image_id": "0521c16f-1642-489f-8fcb-770708fcf709",
+    "metadata": [
+     {
+      "language": "EN",
+      "name": "Heart Sutra — Perfect Wisdom",
+      "description": null
+     }
+    ],
+    "mantra": {
+     "id": "bed76bf2-06fe-4f71-8930-b069d07ba3fc",
+     "mantra": "तद्यथा गते गते पारगते पारसंगते बोधि स्वाहा",
+     "title": "Prajnaparamita Devi",
+     "pronunciation": "Tadyatha Gate Gate Paragate Parasamgate Bodhi Svaha",
+     "mala_image_id": "0521c16f-1642-489f-8fcb-770708fcf709"
+    }
+   },
+   {
+    "id": "906c2855-a58d-4857-9f9d-2b7acd3bed44",
+    "type": "preset",
+    "target_count": 108,
+    "mala_image_id": "0521c16f-1642-489f-8fcb-770708fcf702",
+    "metadata": [
+     {
+      "language": "EN",
+      "name": "Chenrezig — Compassion",
+      "description": null
+     }
+    ],
+    "mantra": {
+     "id": "fe99a463-0ff4-4588-9791-d938aaebc73c",
+     "mantra": "ॐ मणि पद्मे हूँ",
+     "title": "Avalokiteshvara",
+     "pronunciation": "Om Mani Padme Hum",
+     "mala_image_id": "0521c16f-1642-489f-8fcb-770708fcf702"
+    }
+   },
+   {
+    "id": "3cc99511-eed7-43c8-b0d7-3588d477b7d8",
+    "type": "preset",
+    "target_count": 108,
+    "mala_image_id": "0521c16f-1642-489f-8fcb-770708fcf701",
+    "metadata": [
+     {
+      "language": "EN",
+      "name": "Manjushri — Wisdom",
+      "description": null
+     }
+    ],
+    "mantra": {
+     "id": "7f31a0ac-3dc0-4719-8efb-13ba42023fd9",
+     "mantra": "ॐ अ र प च न धीः",
+     "title": "Manjushri",
+     "pronunciation": "Om Ah Ra Pa Tsa Na Dhih",
+     "mala_image_id": "0521c16f-1642-489f-8fcb-770708fcf701"
+    }
+   }
+  ],
+  "total": 9
+ },
+ "bo": {
+  "accumulators": [
+   {
+    "id": "665e78c3-96f0-4d5b-a6c2-84cd03c77215",
+    "type": "preset",
+    "target_count": 108,
+    "mala_image_id": "0521c16f-1642-489f-8fcb-770708fcf705",
+    "metadata": [
+     {
+      "language": "EN",
+      "name": "Itipiso - 9 qualities of Buddha",
+      "description": null
+     }
+    ],
+    "mantra": {
+     "id": "3af29292-2057-4c09-93a0-b51604537c8b",
+     "mantra": "इति पि सो भगवा अरहं सम्मासम्बुद्धो, विज्जाचरणसम्पन्नो सुगतो लोकविदू, अनुत्तरो पुरिसदम्मसारथि सत्था देवमनुस्सानं बुद्धो भगवा ति।",
+     "title": "Itipiso Chant",
+     "pronunciation": "Iti pi so Bhagavā arahaṃ sammā-sambuddho, Vijjā-caraṇa-sampanno sugato lokavidū, Anuttaro purisa-damma-sārathi satthā deva-manussānaṃ buddho bhagavā ‘ti.",
+     "mala_image_id": "0521c16f-1642-489f-8fcb-770708fcf705"
+    }
+   },
+   {
+    "id": "5d3deef3-d9c3-4ea8-bbf3-5f0e3c004ced",
+    "type": "preset",
+    "target_count": 108,
+    "mala_image_id": "0abf3d94-8bff-4b1e-86b6-c6af07e7d194",
+    "metadata": [
+     {
+      "language": "BO",
+      "name": "མི་འཁྲུགས་པའི་གཟུངས་སྔགས།",
+      "description": null
+     }
+    ],
+    "mantra": {
+     "id": "efbb689a-efd4-49e9-a956-dacbbd787180",
+     "mantra": "नमो रत्नत्रयाय ।\nॐ कंकनि कंकनि रोचनि रोचनि त्रोटनि त्रोटनि त्रासनि त्रासनि प्रतिहन प्रतिहन सर्वकर्मपरम्पराणि मे सर्वसत्त्वानां च स्वाहा ॥",
+     "title": "མི་འཁྲུགས་པའི་གཟུངས།",
+     "pronunciation": "༈ ན་མོ་རཏྣ་ཏྲ་ཡཱ་ཡ། ༀ་ཀཾ་ཀ་ནི་ཀཾ་ཀ་ནི། རོ་ཙ་ནི་རོ་ཙ་ནི།  ཏྲོ་ཊ་ནི་ཏྲོ་ཊ་ནི། ཏྲཱ་ས་ནི་ཏྲཱ་ས་ནི།  པྲ་ཏི་ཧ་ན་པྲ་ཏི་ཧ་ན། སརྦ་ཀརྨ་པ་རཾ་པཱ་ར་ཎི་མེ་སརྦ་ས་ཏྭ་ནཱཉྩ་སྭཱ་ཧཱ།",
+     "mala_image_id": "0abf3d94-8bff-4b1e-86b6-c6af07e7d194"
+    }
+   },
+   {
+    "id": "facec15b-fbec-442b-ab8d-289da8541928",
+    "type": "preset",
+    "target_count": 108,
+    "mala_image_id": "0521c16f-1642-489f-8fcb-770708fcf702",
+    "metadata": [
+     {
+      "language": "BO",
+      "name": "རྡོར་སེམས་ཡིག་བརྒྱ།",
+      "description": null
+     }
+    ],
+    "mantra": {
+     "id": "56cf74b5-f73d-4b6b-bf74-bfe292a310a4",
+     "mantra": "ॐ वज्रसत्त्व समयम् अनुपालय । वज्रसत्त्व त्वेनोपतिष्ठ । दृढो मे भव । सुतोष्यो मे भव । सुपोष्यो मे भव । अनुरक्तो मे भव । सर्वसिद्धिं मे प्रयच्छ । सर्वकर्मसु च मे चित्तं श्रेयः कुरु हूँ । ह ह ह ह होः । भगवन् सर्वतथागतवज्र मा मे मुञ्च । वज्री भव महासमयसत्त्व आः ॥",
+     "title": "རྡོར་སེམས་ཡིག་བརྒྱ།",
+     "pronunciation": "ༀ་བཛྲ་སཏྭ་ས་མ་ཡ། མ་ནུ་པཱ་ལ་ཡ། བཛྲ་སཏྭ་ཏྭེ་ནོ་པ། ཏིཥྛ་དྲྀ་ཌྷོ་མེ་བྷ་ཝ། སུ་ཏོ་ཥྱོ་མེ་བྷ་ཝ། སུ་པོ་ཥྱོ་མེ་བྷ་ཝ། ཨ་ནུ་རཀྟོ་མེ་བྷ་ཝ། སརྦ་སིདྡྷི་མྨེ་པྲ་ཡ་ཙྪ། སརྦ་ཀརྨ་སུ་ཙ་མེ། ཙིཏྟཾ་ཤྲེ་ཡཿ་ ཀུ་རུ་ཧཱུྃ། ཧ་ཧ་ཧ་ཧ་ཧོཿ  བྷ་ག་ཝཱན་སརྦ་ཏ་ཐཱ་ག་ཏ་བཛྲ་མཱ་མེ་མུཉྩ། བཛྲཱི་བྷ་ཝ་མ་ཧཱ་ས་མ་ཡ་སཏྭ་ཨཱཿ",
+     "mala_image_id": "0521c16f-1642-489f-8fcb-770708fcf702"
+    }
+   },
+   {
+    "id": "e8bbcb28-7f2a-4eb0-b5ae-d33a1a6a652f",
+    "type": "preset",
+    "target_count": 108,
+    "mala_image_id": "0521c16f-1642-489f-8fcb-770708fcf702",
+    "metadata": [
+     {
+      "language": "BO",
+      "name": "རྡོ་རྗེ་སེམས་དཔའ། — སྒྲིབ་སྦྱོང་",
+      "description": null
+     }
+    ],
+    "mantra": {
+     "id": "5bbf9160-37c9-4d3c-a097-5235cf7152dd",
+     "mantra": "ॐ वज्रसत्त्व हूँ",
+     "title": "རྡོ་རྗེ་སེམས་དཔའ།",
+     "pronunciation": "ཨོཾ་བཛྲ་སཏྭ་ཧཱུྃ།",
+     "mala_image_id": "0521c16f-1642-489f-8fcb-770708fcf702"
+    }
+   },
+   {
+    "id": "79b32a6e-7419-4d46-be17-56efde89bfce",
+    "type": "preset",
+    "target_count": 108,
+    "mala_image_id": "0521c16f-1642-489f-8fcb-770708fcf708",
+    "metadata": [
+     {
+      "language": "BO",
+      "name": "སྒྲོལ་ལྗང་ — སྲུང་སྐྱོབ",
+      "description": null
+     }
+    ],
+    "mantra": {
+     "id": "f95fd729-4696-4b05-a7f4-1c045846ef7a",
+     "mantra": "ॐ तारे तुत्तारे तुरे स्वाहा",
+     "title": "སྒྲོལ་ལྗང་།",
+     "pronunciation": "ཨོཾ་ཏཱ་རེ་ཏུཏྟཱ་རེ་ཏུ་རེ་སྭཱ་ཧཱ།",
+     "mala_image_id": "0521c16f-1642-489f-8fcb-770708fcf708"
+    }
+   },
+   {
+    "id": "ef625c6b-52f9-4c5b-8bd3-fe4964ccca38",
+    "type": "preset",
+    "target_count": 108,
+    "mala_image_id": "0521c16f-1642-489f-8fcb-770708fcf705",
+    "metadata": [
+     {
+      "language": "BO",
+      "name": "གུ་རུ་རིན་པོ་ཆེ། — བྱིན་རླབས",
+      "description": null
+     }
+    ],
+    "mantra": {
+     "id": "ef0f2b6b-4bcc-4777-b256-698ee58f4bfe",
+     "mantra": "ॐ आः हूँ वज्र गुरु पद्म सिद्धि हूँ",
+     "title": "གུ་རུ་རིན་པོ་ཆེ།",
+     "pronunciation": "ཨོཾ་ཨཱཿཧཱུྃ་བཛྲ་གུ་རུ་པདྨ་སིདྡྷི་ཧཱུྃ།",
+     "mala_image_id": "0521c16f-1642-489f-8fcb-770708fcf705"
+    }
+   },
+   {
+    "id": "08975538-4a51-416c-8634-6b65a8158a88",
+    "type": "preset",
+    "target_count": 108,
+    "mala_image_id": "0521c16f-1642-489f-8fcb-770708fcf709",
+    "metadata": [
+     {
+      "language": "BO",
+      "name": "ཤེས་རབ་སྙིང་པོ། — ཕར་ཕྱིན",
+      "description": null
+     }
+    ],
+    "mantra": {
+     "id": "bed76bf2-06fe-4f71-8930-b069d07ba3fc",
+     "mantra": "तद्यथा गते गते पारगते पारसंगते बोधि स्वाहा",
+     "title": "ཡུམ་ཆེན་མོ།",
+     "pronunciation": "ཏདྱ་ཐཱ། ག་ཏེ་ག་ཏེ་པཱ་ར་ག་ཏེ་པཱ་ར་སཾ་ག་ཏེ་བོ་དྷི་སྭཱ་ཧཱ།",
+     "mala_image_id": "0521c16f-1642-489f-8fcb-770708fcf709"
+    }
+   },
+   {
+    "id": "906c2855-a58d-4857-9f9d-2b7acd3bed44",
+    "type": "preset",
+    "target_count": 108,
+    "mala_image_id": "0521c16f-1642-489f-8fcb-770708fcf702",
+    "metadata": [
+     {
+      "language": "BO",
+      "name": "སྤྱན་རས་གཟིགས། — སྙིང་རྗེ",
+      "description": null
+     }
+    ],
+    "mantra": {
+     "id": "fe99a463-0ff4-4588-9791-d938aaebc73c",
+     "mantra": "ॐ मणि पद्मे हूँ",
+     "title": "སྤྱན་རས་གཟིགས།",
+     "pronunciation": "ཨོཾ་མ་ཎི་པདྨེ་ཧཱུྃ།",
+     "mala_image_id": "0521c16f-1642-489f-8fcb-770708fcf702"
+    }
+   },
+   {
+    "id": "3cc99511-eed7-43c8-b0d7-3588d477b7d8",
+    "type": "preset",
+    "target_count": 108,
+    "mala_image_id": "0521c16f-1642-489f-8fcb-770708fcf701",
+    "metadata": [
+     {
+      "language": "BO",
+      "name": "འཇམ་དཔལ་དབྱངས། — ཤེས་རབ",
+      "description": null
+     }
+    ],
+    "mantra": {
+     "id": "7f31a0ac-3dc0-4719-8efb-13ba42023fd9",
+     "mantra": "ॐ अ र प च न धीः",
+     "title": "འཇམ་དཔལ་དབྱངས།",
+     "pronunciation": "ཨོཾ་ཨ་ར་པ་ཙ་ན་དྷཱིཿ",
+     "mala_image_id": "0521c16f-1642-489f-8fcb-770708fcf701"
+    }
+   }
+  ],
+  "total": 9
+ }
+}

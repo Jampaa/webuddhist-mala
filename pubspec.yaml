@@ -1,0 +1,63 @@
+name: webuddhist_mala
+description: "WeBuddhist Mala: a prayer-bead counter that pairs with a Bluetooth ESP32 mala."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.5
+
+# Versions follow WeBuddhist-app where the two share a package (Riverpod 2,
+# Hive, wheel_picker, Phosphor), so lib/features/mala can move back into it.
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State management (same major version as WeBuddhist-app)
+  flutter_riverpod: ^2.6.1
+
+  # Local storage: counts in Hive, settings in SharedPreferences
+  hive_flutter: ^1.1.0
+  shared_preferences: ^2.5.6
+
+  # WeBuddhist public API (mantra catalogue, bead skins, deity images)
+  dio: ^5.11.1
+  cached_network_image: ^4.1.1
+
+  # Bead click, mixed with other audio (ambient session)
+  just_audio: ^0.10.6
+  audio_session: ^0.2.4
+
+  # Bluetooth LE link to the ESP32 mala. universal_ble is BSD-3;
+  # flutter_blue_plus now needs a paid licence for for-profit organisations.
+  universal_ble: ^3.4.2
+
+  # UI
+  wheel_picker: ^0.4.0
+  phosphor_flutter: ^2.1.0
+  google_fonts: ^6.3.3
+  share_plus: ^13.3.1
+  equatable: ^3.0.0
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/audios/
+    - assets/images/
+    - assets/data/
+
+  fonts:
+    # WeBuddhist build of BabelStone Tibetan with rewritten vertical metrics
+    # (see assets/fonts/OFL-BabelStoneTibetan.txt). Same family name as in
+    # WeBuddhist-app so mantra text renders identically.
+    - family: WBTibetanContent
+      fonts:
+        - asset: assets/fonts/WBTibetanContent.ttf
+          style: normal
